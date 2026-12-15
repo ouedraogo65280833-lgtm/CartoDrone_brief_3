@@ -18,12 +18,125 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
-
-
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+AU+SA:wght@100..400&display=swap');
+:root{
+  --noir: #000000;
+  --blanc: #FFFFFF;
+  --background: #dfdfdf;
+  --titre: #076D8C;
+  --vert-menthe: #4EC596;
+  --vert-claire:#8BF269;
+  --bleue: #2E92F6;
+}
+*{
+  text-decoration: none;
+  list-style: none;
+  padding: 0;
+  margin:0;
+}
 /* ===== BASE ===== */
 
 
 /* ===== EN-TÊTE ET MENU ===== */
+body{
+  background-color: var(--background);
+  font-family: "Mona Sans", sans-serif;
+}
+
+.entete{
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--titre);
+  height: 80px;
+  align-items: center;
+}
+.menu{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.menu a{
+    font-size: 1.2rem;
+}
+.entete a{
+  color: var(--blanc);
+  margin: 0 20px;
+}
+.titre{
+  font-size: 2rem;
+}
+
+.videos video{
+  width: 100%;
+  margin-top: 100px;
+  object-fit: cover;
+  position: absolute;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  border-radius: 10px;
+}
+h1{
+  color: var(--blanc);
+  font-size: 80px;
+  text-align: center;
+}
+.text_video p{
+  color: var(--blanc);
+  font-size: 60px;
+  text-align: center;
+}
+.videos{
+  top:100px;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--titre);
+  margin: 4rem 4rem;
+  border-radius: 10px;
+}
+
+.blocs {
+  margin: auto;
+  padding: 10rem 10rem;
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+}
+.bloc{
+  background-color: var(--blanc);
+  border-radius: 15px;
+  padding: 1rem 1rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.bloc img{
+  display: block;
+  width: 100%;
+  height: 600px;
+  border-radius: 10px;
+}
+
+.bouton{
+  background-color: var(--vert-claire);
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+.last_bloc{
+  background-color: var(--vert-menthe);
+}
+h4{
+  color: var(--titre);
+  font-size: 35px;
+}
+p{
+  font-size: 20px;
+}
+
+
 
 
 /* ===== CONTENU ===== */
@@ -33,6 +146,9 @@
 
 
 /* ===== PIED DE PAGE ===== */
+footer{
+  text-align: center;
+}
 
 
 /* ===== RESPONSIVE ===== */
