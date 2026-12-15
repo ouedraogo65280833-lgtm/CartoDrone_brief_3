@@ -10,10 +10,10 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
+  <header class="entete">
+    <a class="titre" href="index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -23,10 +23,9 @@
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
   </header>
-
   <main>
-    <h1>CartoDrone</h1>
 
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
@@ -34,10 +33,42 @@
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+    <section class="videos">
+      <video autoplay muted loop>
+          <source src="videos/drone2.mp4" type="video" controls>
+      </video>
+      <div class="text_video">
+        <h1>Agriculture de précision </h1>
+        <p>Cartographie par drone et satellite pour une agriculture intelligente</p>
+    </section>
+  <div class="blocs">
+  <article class="bloc">
+    <h4>Cartographie</h4>
+    <p>Découvrez comment le drone permet de cartographier une parcelle à travers une mission de drone. </p>
+    <img src="images/carto1.jpeg" alt="">
+    <a href="#">En savoir plus</a>
+  </article>
+  <article class="bloc">
+    <h4>Fosse pédologique</h4>
+    <p>Apprenez à observer les horizons du sol et à le caractériser pour mieux le comprendre à  travers une fosse pédologique.</p>
+    <img src="images/fosse.jpeg" alt="">
+    <a href="#">En savoir plus</a>
+  </article>
+  <article class="bloc">
+    <h4>Analyse de sol</h4>
+    <p>Comprendre les analyse physique et chimique pour mieu connaître les propriétées d’un sol.</p>
+    <img src="images/sol.png" alt="">
+    <a href="#">En savoir plus</a>
+  </article>
+  <article class="bloc last_bloc">
+    <p>Quelle culture pour votre est adaptée pour votre sol ?<br>Utiliser notre outil de recommandation pour évaluer l’adaptabilité de votre culture  et les apports nécessaires.</p>
+<button class="bouton">Accéder à l'outil de recommandation...</button>
+    </article>
+  </div>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Bourahima OUEDRAOGO</p>
   </footer>
 </body>
 </html>
