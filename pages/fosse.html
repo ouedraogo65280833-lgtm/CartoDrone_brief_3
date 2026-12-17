@@ -10,10 +10,11 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <section class="entete_bloc">
+  <header class="entete">
+    <a class="titre" href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
@@ -24,9 +25,19 @@
       </ul>
     </nav>
   </header>
+  </section>
 
   <main>
-    <h1>La fosse pédologique</h1>
+    <section class="img_entete">
+      <img src="../images/couches.jpeg" alt="Couches de sol">
+    <div text_video>
+      <h1>Les couches de la terrebr<br> raconte son histoire</h1>
+      <p>Fosse</p>
+      <p>Profil</p>
+      <p>Horizon</p>
+      <p>Description</p>
+    </div>
+    </section>
 
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
@@ -34,6 +45,39 @@
       votre capsule vidéo et au moins un lien vers une ressource web fiable.
       Le détail complet va dans docs/rapport-fosse.md.
     -->
+      <div class="titre">
+        <h1>Fosse pédologique</h1>
+      </div>
+      <div class="vidfosse">
+      <article class="video_fosse">
+      <video autoplay muted loop type="video" controls>
+          <source src="../videos/fosse.mp4">
+      </video>
+      </article>
+    <div class="texe2">
+      <p>Les grandes lignes de la <br>réalisation à la description<br> d’une fosse pédologique</p>
+    </div>
+  <div class="blocs">
+  <article class="bloc">
+    <h4>Choix du site</h4>
+    <p>Avant de creuser, on choisit un emplacement représentatif de la parcelle:<br> ni zone remaniée, ni bord de chemin, ni point bas. On repère la topographie, la végétation<br> et les traces d'érosion, puis on géolocalise le site au GPS.</p>
+    <img src="../images/fosse1.jpeg" alt="">
+  </article>
+  <article class="bloc">
+    <h4>Réalisation de la fosse</h4>
+    <p>La fosse est creusée à la pioche et à la pelle jusqu'à environ 1.2m de profondeur.<br> Une face est gardée intacte et dégagée proprement : c'est elle qui sera observée.<br> La terre est déposée sur le côté, dans l'ordre des couches,<br> pour pouvoir reboucher correctement.</p>
+    <img src="../images/IMG_5021.jpg" alt="">
+  </article>
+   <article class="bloc">
+    <h4>Description de la fosse</h4>
+    <p>On délimite les horizons du profil et on décrit chacun d'eux : épaisseur, couleur,<br> texture, structure, présence de racines, d'éléments grossiers et de traces d'activité<br> biologique. Des échantillons sont prélevés pour les analyses<br> physiques et chimiques (granulométrie, pH, matière organique).</p>
+    <img src="../images/20261212_104115902_iOS.jpg" alt="">
+  </article>
+  <article class="bloc">
+    <h4>Resultat obtenu</h4>
+    <p>Apprenez à observer les horizons du sol et à le caractériser pour mieux le comprendre à  travers une fosse pédologique.</p>
+  </article>
+  </div>
   </main>
 
   <footer>
