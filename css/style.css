@@ -22,17 +22,18 @@
 :root{
   --noir: #000000;
   --blanc: #FFFFFF;
-  --background: #dfdfdf;
+  --background: #FFFFFF;
   --titre: #076D8C;
   --titre1: #115A92;
   --vert-menthe: #4EC596;
   --vert-claire:#8BF269;
+  --vert: #ABD629;
   --bleue: #2E92F6;
   --vert-sobre: #B2FFB0;
+  --bleue-marin: #9AC1C1
 }
 *{
   text-decoration: none;
-  list-style: none;
   padding: 0;
   margin:0;
 }
@@ -51,15 +52,18 @@ body{
   background-color: var(--titre);
   height: 80px;
   align-items: center;
+  margin-left: 70px;
+  margin-right: 70px;
 }
 .menu{
+  list-style: none;
   display: flex;
   align-items: center;
+  padding: 5rem;
 }
 .menu a{
-    font-size: 1.2rem;
-    padding: 0.5rem;
-    display: block;   
+    font-size: 1rem;
+    display: block;
 }
 .menu a:hover{
   background-color: var(--titre1);
@@ -78,7 +82,14 @@ body{
   font-size: 2rem;
 }
 
-
+.menu_hamb{
+  position: absolute;
+  left: 300px;
+  top: 30px;
+  width: 56px;
+  height:56px;
+  display: none;
+}
 /* ===== CONTENU ===== */
 
 /* Index.html  */
@@ -147,19 +158,30 @@ h1{
   display: flex;
   flex-direction: column;
 }
-.bloc{
+
+.bloccarto p{
+  background-color: var(--bleue-marin);
+}
+.bloc{  
   background-color: var(--blanc);
   border-radius: 15px;
   padding: 1rem 1rem;
   margin-bottom: 10px;
+  text-align: center;
 }
 .bloc img{
   display: block;
   width: 100%;
-  height: 600px;
+  height: auto;
+  object-fit: cover;
   border-radius: 10px;
+  justify-content: center;
+  
 }
 
+.bloc li{
+  list-style: none;
+}
 .bouton{
   background-color: var(--vert-claire);
   padding: 10px 10px;
@@ -168,6 +190,7 @@ h1{
 .last_bloc{
   background-color: var(--vert-menthe);
 }
+
 h4{
   color: var(--titre);
   font-size: 35px;
@@ -192,7 +215,7 @@ p{
   margin-top: 100px;
   object-fit: cover;
   position: absolute;
-  height: 100%;
+  height: 100%; 
   object-fit: cover;
   z-index: -1;
   border-radius: 10px;
@@ -213,10 +236,14 @@ p{
 .vidfosse{
   padding: 1rem 1rem;
 }
-.video_fosse{
+.vidfosse{
   text-align: center;
 }
-.video_fosse video{
+
+.video_carto video{
+  height: 10px;
+}
+.vidfosse video{
   background-color: var(--blanc);
   width: 80%;
   margin-top: 50px;
@@ -232,18 +259,155 @@ p{
   left: 500px;
 }
 
-.texe2 p{
+.texte2 p{
   color: var(--titre);
-  font-size: 80px;
+  font-size: 40px;
   text-align: center;
 }
-/* ===== FORMULAIRES ===== */
+.texte2{
+  margin-left: 90px;
+  margin-right: 90px;
+  border: dashed var(--titre) ;
+}
+.container{
+  min-width: 600px;
+  min-height: 500px;
+}
 
+/* css contact*/
+label{
+  font-weight: bold;
+  color: var(--titre);
+}
+.h4{
+  font-weight: bold;
+}
+/* ===== FORMULAIRES ===== */
+.body{
+  background-image: url("../images/Carte du monde antique en parchemin sépia.png");
+}
+.h4{
+  text-align: center;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  padding: 10rem 10rem;
+  font-size: 20px;
+}
+
+form input{
+  margin: 2rem 2rem;
+  height: 30px;
+  border-radius: 7px;
+}
+.message input{
+  height: 80px;
+  width: 700px;
+}
+
+.objet input{
+  height: 60;
+  width: 350px;
+}
+
+button{
+  background-color: var(--titre);
+  font-size: 20px;
+  padding: 1rem 1rem;
+  border-radius: 7px;
+  position: relative;
+  left: 700px;
+  bottom: 140px;
+}
+
+/* ===== OUTIL DE RECOMMANDATION ===== */
+
+.titre_recommandation h1{
+  font-size: 30px;
+  color: var(--titre);
+}
+.bloc_outil{
+  background-color: var(--blanc);
+  border-radius: 10px;
+}
+
+.blocs_outil{
+  padding: 5rem 10rem;
+}
+
+.choix_culture{
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.intro_recommandation{
+  margin-bottom: 30px;
+}
+.nutriments{
+  margin-top: 50px;
+}
+/*==== FOSSSE====*/
+.bloc_2 li{
+  list-style: none;
+  background-color: var(--titre);
+}
+
+.bloc_2{
+   justify-content: center;
+}
+
+.bloc_2 img{
+  width: 50%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/*==== A PROPOS ====*/
+.presentation{
+  text-align: center;
+}
+
+.presentation img{
+  width: 40%;
+  object-fit: cover;
+  border-radius: 150px 50px 150px 50px;
+  
+}
+.image_propos{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+
+}
+.image_propos img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+}
 
 /* ===== PIED DE PAGE ===== */
 footer{
   text-align: center;
 }
 
-
 /* ===== RESPONSIVE ===== */
+/*@media screen and (max-width: 1200px) {
+  .menu_hamb{
+    display: block;
+  }
+  .menu{
+    position: absolute;
+  }
+  .bloc img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    max-height: 220px;
+    object-fit: cover;
+  }
+}
+*/
