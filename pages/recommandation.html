@@ -11,10 +11,11 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <section class="entete_bloc">
+  <header class="entete">
+    <a class="titre" href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -25,8 +26,9 @@
       </ul>
     </nav>
   </header>
+  </section>
 
-  <main>
+  <main class="container">
     <h1>Outil de recommandation de cultures</h1>
 
     <!-- TODO :
@@ -36,6 +38,46 @@
       Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
       la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
     -->
+      <div class="titre_recommandation">
+        <h1>Quelle culture pour votre sol ?</h1>
+      </div>
+      <div class="blocs_outil">
+        <article class="bloc_outil">
+          <p class="intro_recommandation">Choississez une culture et l'outil vous dira si elle peut réussir dans ce sol en fonction des besoins de la culture et ce qu'il faut apporter</p>
+          <label for="choix_culture">Choisissez une culture</label>
+          <select class="choix_culture">
+            <option value="">Choisissez une culture</option>
+            <option value="mais">Maïs</option>
+            <option value="riz">Riz</option>
+            <option value="arachide">Arachide</option>
+            <option value="ble">Blé</option>
+            <option value="haricot">Haricot</option>
+          </select>
+          <p>Résultat de votre choix</p>
+          <p class="verdict">Exemple: le maïs est adapté</p>
+          <div class="nutriments">
+          <p>La quantité de nutriments dont votre culture a besoin pour mieux produire</p>
+          <section class="nutriments1">
+            <p>Nutriments</p>
+            <div>
+              <p>Azote</p>
+            </div>
+            <div>
+              <p>Phosphore</p>
+            </div>
+            <div>
+              <p>Potassium</p>
+              <div>
+                <p>Urée</p>
+              </div>
+            </div>
+          </div>
+          </section>
+          <section class="quantite">
+            <p>Quantité de nutriments</p>
+          </section>
+        </article>
+      </div>
   </main>
 
   <footer>
