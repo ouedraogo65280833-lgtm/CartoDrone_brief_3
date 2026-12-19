@@ -10,10 +10,11 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <section class="entete_bloc">
+  <header class="entete">
+    <a class="titre" href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -24,8 +25,9 @@
       </ul>
     </nav>
   </header>
+  </section>
 
-  <main>
+  <main class="container">
     <h1>À propos</h1>
 
     <!-- TODO :
@@ -33,6 +35,81 @@
       les partenaires du terrain, les sources de vos données et les crédits
       des images et des vidéos.
     -->
+      <section id="a-propos" aria-labelledby="titre-apropos">
+  <h2 id="titre-apropos">À propos</h2>
+
+  <article class="presentation">
+    <img src="../images/WhatsApp Image 2026-12-02 at 16.59.25.jpeg">
+    <h3>Qui suis-je ?</h3>
+    <div class="texte">
+    <p>
+      Je m'appelle <strong>Bourahima OUEDRAOGO</strong>.
+      Titulaire d'une licence en production végétale et agronomie du Centre Universitaire de Tenkodogo/Université THOMAS Sankara,
+      Je fait partie de la première promotion de la Digital Farming School, une école d' agriculture numérique à la
+      où j'apprends à relier le terrain, la programmation, les données et le web.
+    </p>
+    </div>
+  </article>
+  <article class="bloc">
+    <h3>Contexte du projet</h3>
+    <p>
+      CartoDrone est le projet 3 de ma formation à la Digital Farming School.
+      Il s'appuie sur le cours de pédologie et sur le module « SIG et télédétection » :
+      cartographier le terrain de la DFS, le terrain ou le TP de pédologie c'est 
+      déroulé avec un drone et un GPS, puis utiliser la carte et le relief pour
+      choisir l'emplacement de la fosse pédologique. Le site présente la
+      cartographie, la fosse, les analyses du sol et un outil de 
+      recommandation par culture.
+    </p>
+    <div class="image_propos">
+    <figure>
+      <img src="../images/carte_fds.png">
+      <figcaption>Cartographie</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/pédo.jpeg">
+      <figcaption>Pédologie</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/drone.jpeg">
+      <figcaption>Drone</figcaption>
+    </figure>
+    </div>
+  </article>
+
+  <article class="bloc">
+    <h3>Partenaires du terrain</h3>
+    <ul>
+      <li>[Nom du propriétaire ou de l'exploitation] : accès à la parcelle et autorisation de vol</li>
+      <li>[Nom du pilote ou de la structure qui a fourni le drone]</li>
+      <li>[Encadrant ou enseignant de pédologie]</li>
+      <li>Digital Farming School : formation et encadrement</li>
+    </ul>
+  </article>
+
+  <article class="bloc">
+    <h3>Sources des données</h3>
+    <ul>
+      <li><strong>Photos aériennes et relevés GPS</strong> : collectés par mes soins sur la parcelle de [lieu], le [date].</li>
+      <li><strong>Cartes et surface</strong> : produites avec QGIS, QGroundControl et WebODM (logiciels libres).</li>
+      <li><strong>Analyses du sol</strong> : [laboratoire ou méthode utilisée].</li>
+      <li><strong>Méthodes et formules</strong> : cours « GPS et cartographie par drone », Digital Farming School, décembre 2026.</li>
+      <li><strong>Besoins des cultures</strong> : [source de ton tableau, par exemple FAO ou fiche technique].</li>
+    </ul>
+  </article>
+
+  <article class="bloc">
+    <h3>Crédits</h3>
+    <ul>
+      <li>Vidéo : réalisée par Ouedraogo, [année].</li>
+      <li>Orthophoto, cartes et captures d'écran : réalisées par Ouedraogo avec QGIS et WebODM.</li>
+      <li>Photos de terrain : Ouedraogo.</li>
+      <li>Image « [titre] » : [auteur], [licence], via
+        <a href="[lien du fichier]" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</li>
+      <li>Logiciels libres : QGIS, QGroundControl, WebODM (OpenDroneMap).</li>
+    </ul>
+  </article>
+</section>
   </main>
 
   <footer>
