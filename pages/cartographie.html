@@ -14,6 +14,9 @@
   <header class="entete">
     <a class="titre" href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
+            <button class="menu_hamb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+              <img src="../images/menu-bar.png" alt="" width="40px">
+            </button>
       <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -27,7 +30,7 @@
   </header>
   </section>
 
-  <main>
+  <main class="container">
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.
@@ -43,24 +46,16 @@
       <p>Drone et agriculture</p>
     </div>
     </section>
-
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
       <div class="titre">
         <h1>Cartographie</h1>
       </div>
       <div class="vidfosse">
-      <article class="video_fosse">
       <video autoplay muted loop type="video" controls>
-          <source src="../videos/fosse.mp4">
+          <source src="../videos/carto.mp4">
+      </div>
       </video>
-      </article>
-    <div class="texe2">
-      <p>Les grandes lignes de la <br>réalisation à la description<br> d’une fosse pédologique</p>
+    <div class="texte2">
+      <p> La parcelle sur laquelle le TP de pédologie a été cartographiée<br> avec un drone et un GPS pour obtenir une<br> orthophoto mesurable et un modèle de relief, qui<br> servent à choisir l'emplacement de<br> la fosse pédologique.</p>
     </div>
   <div class="blocs">
   <article class="bloc">
@@ -76,21 +71,43 @@
   </article>
   <article class="bloc">
      <img src="../images/Agriculteurs et drone au coucher du soleil.png" alt="">
-     <p>La cartographie par drone<br> au service de l’agricultue.<br> De la planification de mission<br> au rendu final.</p>
+     <p>La cartographie par drone au service de l’agricultue. De la planification de mission au rendu final.</p>
   </article>
-  <article class="bloc">
-    <h4>Réalisation de la fosse</h4>
-    <p>La fosse est creusée à la pioche et à la pelle jusqu'à environ 1.2m de profondeur.<br> Une face est gardée intacte et dégagée proprement : c'est elle qui sera observée.<br> La terre est déposée sur le côté, dans l'ordre des couches,<br> pour pouvoir reboucher correctement.</p>
-    <img src="../images/IMG_5021.jpg" alt="">
+  <article class=" bloc bloccarto">
+    <h4>Planification de la mission</h4>
+    <h3>Préparer dans QGIS</h4>
+  <ol>
+    <li>Créer un projet en EPSG:32630 (UTM 30N, en mètres).</li>
+    <li>Ajouter un fond satellite.</li>
+    <li>Dessiner le contour de la parcelle en polygone.</li>
+    <li>Calculer la surface en hectares.</li>
+    <li>Repérer les obstacles et le point de décollage.</li>
+    <li>Exporter le contour en KML pour le logiciel de vol.</li>
+  </ol>
+    <img src="../images/gps.jpeg" alt="">
   </article>
    <article class="bloc">
-    <h4>Description de la fosse</h4>
-    <p>On délimite les horizons du profil et on décrit chacun d'eux : épaisseur, couleur,<br> texture, structure, présence de racines, d'éléments grossiers et de traces d'activité<br> biologique. Des échantillons sont prélevés pour les analyses<br> physiques et chimiques (granulométrie, pH, matière organique).</p>
-    <img src="../images/20261212_104115902_iOS.jpg" alt="">
+    <h4>Lever au GPS</h4>
+    <ol>
+    <li>Envoyer le projet sur le téléphone avec QFieldSync.</li>
+    <li>Relever les sommets de la parcelle et l'emplacement de la fosse.</li>
+    <li>Poser 5 cibles : 4 coins et 1 au centre.</li>
+    <li>Mesurer chaque cible plusieurs fois et noter la précision.</li>
+    <li>Exporter les coordonnées en CSV (nom, X, Y, Z).</li>
+  </ol>
+  <img src="../images/terrain.jpeg">
   </article>
   <article class="bloc">
-    <h4>Resultat obtenu</h4>
-    <p>Apprenez à observer les horizons du sol et à le caractériser pour mieux le comprendre à  travers une fosse pédologique.</p>
+    <h4>Planifier le vol</h4>
+    <ol>
+    <li>Choisir la hauteur de vol selon le GSD voulu : 100 m donne 2,74 cm/px.</li>
+    <li>Régler les recouvrements (80 % frontal, 70 % latéral), la vitesse (≈ 5 m/s) et la caméra (−90°).</li>
+    <li>Calculer la mission : 6 lignes de vol, environ 78 photos, environ 6 min.</li>
+    <li>Tracer la mission « Survey » dans QGroundControl à partir du KML.</li>
+    <li>Ajouter le retour au départ, envoyer la mission au drone et sauvegarder le fichier .plan.</li>
+     <img src="../images/terrain.jpeg">
+  </ol>
+  
   </article>
   </div>
   </main>
