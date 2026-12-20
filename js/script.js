@@ -19,7 +19,14 @@
 // =========================================================
 
 // ===== MENU =====
+const boutonMenu = document.querySelector(".menu_hamb");
+const menu = document.querySelector(".menu");
 
+  boutonMenu.addEventListener("click", () => {
+    const estOuvert = menu.classList.toggle("ouvert");
+    boutonMenu.setAttribute("aria-expanded", String(estOuvert));
+    boutonMenu.setAttribute('aria-label', estOuvert ? "Fermer le menu" : "Ouvrir le menu");
+  })
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
