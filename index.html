@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
@@ -14,6 +14,9 @@
   <header class="entete">
     <a class="titre" href="index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
+      <button class="menu_hamb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+         <img src="images/menu-bar.png" alt="" width="40px">
+      </button>
       <ul class="menu">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -24,10 +27,9 @@
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
-    </div>
   </header>
   </section>
-  <main>
+  <main class="container">
 
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
@@ -47,48 +49,57 @@
     <div class="bloc_img_entete">
     <article class="imgs_entete">
     <img src="images/imgdrone1.jpeg" alt="Fosse pédologique vue du ciel">
+    <p>En Afrique, l'agriculture numérique s'impose peu à peu comme une réponse aux défis de productivité.</p>
+    <p>Pourtant, la majorité des exploitations restent de petite taille et dépendent encore de méthodes</p>
+    <p>traditionnelles, ce qui limite leurs rendements. Les outils numériques, comme les applications mobiles,</p>
+    <p>les capteurs et les images satellites, permettent de suivre les cultures, de prévoir la météo et de mieux</p>
+    <p>gérer l'eau et les intrants. Le principal obstacle n'est pas seulement technologique : il tient aussi au</p>
+    <p>manque de connectivité en zone rurale, au coût des équipements et à la faible formation des </p>
+    <p>manque de connectivité en zone rurale, au coût des équipements et à la faible formation des</p>
+    <p>essentiel. Numériser l'agriculture, c'est aussi mieux relier les producteurs aux marchés, afin de réduire</p>
+    <p>les pertes après récolte et d'améliorer les revenus. Nous avons une occasion à saisir.</p>
     </article>
     <article class="imgs_entete">
     <img src="images/imgdrone2.jpeg" alt="Zone en cours de nettoyage">
-    <p>En Afrique, l'agriculture est beacoup plus physique et faite</p>
-    <P>sur de grande surface. Malgré l'extension, on arrive toujour</P>
-    <P>pas à atteindre l'auto-suffisance alimentaire. Le defis de</P>
+    <p>En Afrique, l'agriculture est beaucoup plus physique et faite</p>
+    <P>sur de grandes surfaces. Malgré l'extension, on arrive toujours</P>
+    <P>pas à atteindre l'autosuffisance alimentaire. Le defi de</P>
     <P>notre est trouver des solution nouvelle avec les nouvelles</P>
-    <p>technologie, nous avons le nécessaire pour sortir, tirer </p>
+    <p>technologies, nous avons le nécessaire pour sortir, tirer </p>
     <p>notre agriculture de l'archaïsme et de la rendre de plus</p>
     <P>en plus moderne. Moderniser notre secteur agricole, c'est</P>
-    <p>aussi viser l'éfficience et non l'éfficacité, nous devons</p>
+    <p>aussi viser l'éfficience et non l'efficacité, nous devons</p>
     <p>produire plus avec le moins de ressources, moyens possible </p>
-    <p>Les drones dans le secteur agricole sont pas encore dans une</p>
-    <p>phase d'utlisation a plein potentiel et l'une des raison</p>
-    <p>est que nos systèmes de production sont mal organiser</p>
+    <p>Les drones dans le secteur agricole ne sont pas encore dans une</p>
+    <p>phase d'utlisation a leur plein potentiel et l'une des raisons</p>
+    <p>est que nos systèmes de production sont mal organisé</p>
     <p>Nous avons un defis à relévé</p>
     </article>
     </div>
   </section>
   <div class="blocs">
   <article class="bloc">
-    <h4>Cartographie</h4>
+    <h4 class="titreh4">Cartographie</h4>
     <p>Découvrez comment le drone permet de cartographier une parcelle à travers une mission de drone. </p>
     <img src="images/carto1.jpeg" alt="">
-    <a href="#">En savoir plus</a>
+    <a href="pages/cartographie.html">En savoir plus</a>
   </article>
   <article class="bloc">
-    <h4>Fosse pédologique</h4>
+    <h4 class="titreh4">Fosse pédologique</h4>
     <p>Apprenez à observer les horizons du sol et à le caractériser pour mieux le comprendre à  travers une fosse pédologique.</p>
     <img src="images/fosse.jpeg" alt="">
-    <a href="#">En savoir plus</a>
+    <a href="pages/fosse.html">En savoir plus</a>
   </article>
   <article class="bloc">
-    <h4>Analyses du sol</h4>
+    <h4 class="titreh4">Analyses du sol</h4>
     <p>Comprendre les analyse physique et chimique pour mieu connaître les propriétées d’un sol.</p>
     <img src="images/sol.png" alt="">
-    <a href="#">En savoir plus</a>
+    <a href="pages/analyses.html">En savoir plus</a>
   </article>
   <article class="bloc last_bloc">
     <p>Quelle culture pour votre est adaptée pour votre sol ?<br>Utiliser notre outil de recommandation pour évaluer l’adaptabilité de votre culture  et les apports nécessaires.</p>
-<button class="bouton">Accéder à l'outil de recommandation...</button>
-    </article>
+    <button class="bouton"><a href="pages/recommandation.html"> accéder à l'outil de recommandation...</a></button>
+  </article>
   </div>
   </main>
 

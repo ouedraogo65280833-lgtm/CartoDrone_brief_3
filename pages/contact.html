@@ -9,24 +9,29 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+<body class="body">
+ <section class="entete_bloc">
+  <header class="entete">
+    <a class="titre" href="index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+            <button class="menu_hamb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+               <img src="../images/menu-bar.png" alt="" width="40px">
+            </button>
+      <ul class="menu">
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
+        <li><a href="../pages/cartographie.html">Cartographie</a></li>
+        <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        <li><a href="../pages/a-propos.html">À propos</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
   </header>
-
-  <main>
-    <h1>Contact</h1>
+  </section>
+  <main class="container">
+    <h1>Vous pouvez nous contacté pour en savoire plus sur le projet</h1>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -34,10 +39,39 @@
       culture concernée…). Chaque champ a son <label>. La validation et les
       messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
     -->
+      <h4 class="h4">Utiliser le formulaire suivant pour nous contacté pour une mission ou question de comprehension</h4>
+      <hr>
+      <form action="" method="get">
+        <fieldset>
+          <legend>Vos informations</legend>
+        <div>
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Nom">
+          <label for="Prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Prénom">
+        </div>
+          <label for="e-mail">E-mail</label>
+          <input type="text" id="e-mail" name="e-mail" placeholder="exemple@gmail.com" required>
+          <label for="tel">Numéro de téléphone</label>
+          <input type="tel" id="numero" name="numero" placeholder="+225 0565280833">
+        </fieldset>
+        <fieldset>
+          <legend>Information sur le message</legend>
+          <div class="objet">
+          <label for="texte">Objet de la demande</label>
+          <input type="text" id="demande" name="demande" placeholder="Objet" required>
+          </div>
+          <div class="message">
+              <label for="texte">votre message</label>
+          <input type="text" id="message" name="message" placeholder="Entrez votre message">
+          </div>
+        </fieldset>
+      </form>
+      <button>Envoyer</button>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Bourahima OUEDRAOGO</p>
   </footer>
 </body>
 </html>
