@@ -47,13 +47,15 @@ body{
 }
 
 .entete{
+  width: 100%;
+  margin: 0;
+  position: fixed;
   display: flex;
   justify-content: space-between;
   background-color: var(--titre);
   height: 80px;
   align-items: center;
-  margin-left: 70px;
-  margin-right: 70px;
+  align-items: center;
 }
 .menu{
   list-style: none;
@@ -83,16 +85,21 @@ body{
 }
 
 .menu_hamb{
-  position: absolute;
-  left: 300px;
-  top: 30px;
-  width: 56px;
-  height:56px;
   display: none;
+  background: none;
+  border: none;
+  color: var(--blanc);
+  font-size: 2rem;
+  padding: 0 10px;
+  left: 0;  
+  bottom: 0;    
+  cursor: pointer;
+}
+
+.entete{
+  position: relative;
 }
 /* ===== CONTENU ===== */
-
-/* Index.html  */
 .videos video{
   width: 100%;
   margin-top: 100px;
@@ -167,6 +174,10 @@ h1{
   border-radius: 15px;
   padding: 1rem 1rem;
   margin-bottom: 10px;
+  
+}
+
+.bloc a{
   text-align: center;
 }
 .bloc img{
@@ -181,11 +192,17 @@ h1{
 
 .bloc li{
   list-style: none;
+  margin-left: 200px;
 }
 .bouton{
   background-color: var(--vert-claire);
   padding: 10px 10px;
   border-radius: 10px;
+  position: relative;
+  justify-content: center;
+  bottom: 5px;
+  left: 10px;
+  
 }
 .last_bloc{
   background-color: var(--vert-menthe);
@@ -366,6 +383,23 @@ button{
   object-fit: cover;
 }
 
+/*==== ANALYSES DE SOL====*/
+
+caption{
+  font-size: 40px ;
+}
+.tableau{
+  padding-left: 20rem;
+}
+table th{
+  padding: 2rem;
+}
+table{
+  background-color: var(--titre);
+}
+
+
+
 /*==== A PROPOS ====*/
 .presentation{
   text-align: center;
@@ -394,13 +428,44 @@ footer{
   text-align: center;
 }
 
+
+/*===ANIMATION===*/
+
+@keyframes zoomIn{
+  from{opacity: 0; transform: scale(0.9);}
+  to{opacity:1; transform: scale(1);}
+}
+.imgs_entete img{
+  animation: zoomIn 0.8s;
+}
 /* ===== RESPONSIVE ===== */
-/*@media screen and (max-width: 1200px) {
+
+@media screen and (max-width: 1200px) {
   .menu_hamb{
     display: block;
   }
   .menu{
+    display: none;             
     position: absolute;
+    top: 100%;                  
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.5rem 0;           
+    background-color: var(--titre);
+    border-radius: 0 0 10px 10px;
+    z-index: 1;
+  }
+  .menu.ouvert{
+    display: flex;        
+  }
+  .menu a{
+    padding: 12px 20px;
+  }
+  .entete{
+    margin-left: 0;
+    margin-right: 0;
   }
   .bloc img{
     max-width: 100%;
@@ -409,5 +474,28 @@ footer{
     max-height: 220px;
     object-fit: cover;
   }
+
+  .videos video{
+  width: 50%;
+  margin-top: 100px;
+  object-fit: cover;
+  position: absolute;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  border-radius: 10px;
 }
-*/
+
+h1{
+  color: var(--blanc);
+  font-size: 20px;
+  text-align: center;
+}
+.text_video p{
+  color: var(--titre);
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+}
+
+}
