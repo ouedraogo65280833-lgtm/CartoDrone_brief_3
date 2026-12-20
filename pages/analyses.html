@@ -10,10 +10,14 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <section  class="entete-bloc">
+  <header class="entete">
+    <a class="titre" href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+            <button class="menu_hamb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+               <img src="../images/menu-bar.png" alt="" width="40px">
+            </button>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -23,10 +27,16 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+  </section>
   </header>
 
-  <main>
-    <h1>Analyses du sol</h1>
+  <main class="container">
+<section class="img_entete">
+      <img src="../images/sol.png" alt="Analyse de sol">
+    <div text_video>
+      <p>Connaître les éléments qui compose<br> votre sol est nécessaire pour<br> adapter vos cultures</p>
+    </div>
+    </section>
 
     <!-- TODO :
       Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
@@ -34,8 +44,16 @@
       Ajoutez au moins un lien vers une ressource web fiable.
       Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
     -->
-  </main>
+      <div class="titre">
+        <h1>Analyses physico-chimiques du sol</h1>
+      </div>
+  <section class="analyses-sol">
 
+  <p>
+    Un échantillon composite par horizon a été prélevé sur la parcelle à de profondeur 1.2m
+    et analysé par au laboratoire. Les résultats ci-dessous sont
+    ceux utilisés par l'outil de recommandation du site.
+</main>
   <footer>
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
